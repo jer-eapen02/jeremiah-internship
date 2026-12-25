@@ -15145,7 +15145,7 @@ a.btn-slider:hover {
   margin: 0 6px;
   display: inline-block;
   zoom: 1;
-  *display: inline;
+  display: inline;
 }
 
 .testi-slider .flex-control-paging li a {
@@ -16713,4 +16713,73 @@ img {
 
 .no-cursor {
   cursor: not-allowed;
+}
+
+/* 
+
+HOT COLLECTIONS
+
+*/
+
+.collection-img {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.btn-slider {
+  background-color: #fff;
+  border-radius: 50%;
+  border: 2px solid #dcdfe6;
+  height: 40px;
+  padding: 0 16px;
+  transition: all 0.3s ease;
+}
+
+.btn-slider:hover {
+  box-shadow: 0 4px 16px 0 rgba(0, 0, 0, 0.2);
+  transform: scale(1.10);
+}
+
+.nft_coll_pp .skeleton-box {
+  width: 60px;
+  border-radius: 100%;
+  padding: 28px;
+}
+
+.collection-title .skeleton-box {
+  width: 50%;
+}
+
+.collection-code .skeleton-box {
+  width: 30%;
+}
+
+.skeleton {
+  display: flex;
+  flex: 1 1 0%;
+  gap: 16px;
+  overflow: hidden;
+}
+
+.skeleton-slide {
+  flex: 0 0 calc((100% - 48px) / 4);
+}
+
+/* 
+
+RESPONSIVENESS
+
+*/
+
+@media (max-width: 992px) {
+  .skeleton-slide {
+    flex: 0 0 calc((100% - 16px) / 2);
+  }
+}
+
+@media (max-width: 576px) {
+  .skeleton-slide {
+    flex: 0 0 100%;
+  }
 }
